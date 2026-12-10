@@ -1,0 +1,33 @@
+SALES DATA ANALYSIS REPORT
+==========================
+
+Total Revenue: Rs. 659000
+Total Orders: 20
+Average Order Value: Rs. 32950.00
+
+Top Selling Products:
+Product
+Headphones    20
+Mouse         16
+Keyboard      15
+Mobile        12
+Monitor        7
+Tablet         7
+Laptop         5
+
+Category-wise Sales:
+Category
+Accessories     44000
+Electronics    615000
+
+Region-wise Sales:
+Region
+East      84000
+North    206400
+South    152400
+West     216200
+
+Monthly Sales:
+Month
+2026-01    339800
+2026-02    319200
